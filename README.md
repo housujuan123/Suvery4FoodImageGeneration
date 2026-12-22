@@ -1,4 +1,4 @@
 # Suvery4FoodImageGeneration
 **Food Image Generation: A Survey**
 
-*Official implementation of our paper accepted by ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM).*
+*Our survey paper has been accepted for publication in ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM).*
